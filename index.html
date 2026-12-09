@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#102A2E">
+<meta name="description" content="Live HR, IR and labour-law briefing for Indian manufacturing: Labour Codes, EPFO, ESIC, case laws, case tracker, AICPI and deadlines.">
+<title>HR &amp; Labour Law Daily</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<style>
+body{margin:0} a{color:var(--link)}a:hover{color:var(--ink)}
+.ap{--bg:#F5F4EF;--card:#FFFFFF;--ink:#15171C;--mut:#4B5260;--line:#DEDBD2;--soft:#ECEAE4;--link:#0F5C63;--hero:#102A2E}
+.ap.dark{--bg:#121417;--card:#1C1F24;--ink:#ECEDEF;--mut:#A9AFBA;--line:#30343B;--soft:#25292F;--link:#7FD3D9;--hero:#0B3B40}
+.chip{flex:0 0 auto;min-height:44px;padding:0 16px;border-radius:99px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px/1 Inter,sans-serif;cursor:pointer} .chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.card{all:unset;box-sizing:border-box;width:100%;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:8px} .card:hover,.card:focus-visible,.dcard:hover,.dcard:focus-visible{border-color:var(--ink);outline:none}
+.hcard{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:14px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);color:#F5F4EF} .hcard:hover,.hcard:focus-visible{background:rgba(255,255,255,.13);outline:none}
+.dcard{all:unset;box-sizing:border-box;cursor:pointer;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:4px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px} .hgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px} .dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(128px,1fr));gap:8px}
+.trow{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 150px minmax(0,1.5fr);gap:12px;align-items:center;padding:12px 14px;border-top:1px solid var(--line);font:400 14px/1.4 Inter,sans-serif;color:var(--ink)} .trow:hover,.trow:focus-visible{background:var(--soft);outline:none}
+.tg{font:600 12px/1 'Space Grotesk',sans-serif;letter-spacing:.08em;text-transform:uppercase} .lbl{margin:0;font:600 13px/1 'Space Grotesk',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
+.k-ir{color:#C2410C}.k-hr{color:#2563EB}.k-co{color:#7C3AED}.k-pf{color:#0F766E}.k-es{color:#0369A1}.k-pe{color:#A16207}.k-mw{color:#BE185D}.k-em{color:#15803D}.k-ex{color:#9333EA}.k-la{color:#B91C1C}.k-cl{color:#1D4ED8}.k-tr{color:#475569}.k-cp{color:#0F5C63}
+.ap.dark .k-tr{color:#A9B4C4}.ap.dark .k-cl,.ap.dark .k-hr{color:#8DB0FF}.ap.dark .k-la{color:#F28B82}.ap.dark .k-co{color:#C4A5FF}.ap.dark .k-ex{color:#D7A6FF}.ap.dark .k-cp,.ap.dark .k-pf{color:#5FD1C4}
+.pill{font:600 12px/1 Inter,sans-serif;border-radius:99px;padding:5px 10px;white-space:nowrap;justify-self:start}
+.s-new{background:#C2410C;color:#FFFFFF}.s-adm{background:#E0E7FF;color:#3730A3}.s-hea{background:#FEF3C7;color:#92400E}.s-dec{background:#DCFCE7;color:#166534}.s-dis{background:#E2E8F0;color:#334155}.s-red{background:#FEE2E2;color:#991B1B}.s-none{background:var(--soft);color:var(--mut)}
+.nav{all:unset;box-sizing:border-box;min-height:44px;padding:0 18px;border-radius:12px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:600 14px/44px Inter,sans-serif;cursor:pointer;text-align:center} .nav:hover{border-color:var(--ink)}
+.row{display:grid;grid-template-columns:140px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line);font:400 15px/1.5 Inter,sans-serif}
+.chk{all:unset;box-sizing:border-box;width:100%;cursor:pointer;display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);font:500 15px/1.45 Inter,sans-serif;color:var(--ink)}
+.ov{position:fixed;inset:0;z-index:50;background:rgba(10,12,16,.6);display:flex;align-items:flex-start;justify-content:center;padding:5vh 16px;overflow-y:auto;box-sizing:border-box}
+.clamp{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+@media (max-width:700px){.row{grid-template-columns:1fr;gap:2px}.trow{grid-template-columns:1fr;gap:6px}.thead{display:none!important}.ov{padding:0}.ov article{border-radius:0!important;min-height:100vh}h1.big{font-size:30px!important}}
+
+:root{color-scheme:light dark}
+html,body{background:#F5F4EF;margin:0}
+@media (prefers-color-scheme: dark){html,body{background:#121417}:root:not([data-theme="light"]) .ap{--bg:#121417;--card:#1C1F24;--ink:#ECEDEF;--mut:#A9AFBA;--line:#30343B;--soft:#25292F;--link:#7FD3D9;--hero:#0B3B40}}
+body.lock{overflow:hidden}
+.bar{position:sticky;top:0;z-index:20;background:var(--hero);color:#F5F4EF;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;display:flex;align-items:center;gap:12px}
+.bar h1{margin:0;font:700 18px/1.2 'Space Grotesk',sans-serif;flex:1}
+.ib{all:unset;cursor:pointer;min-width:44px;min-height:44px;display:flex;align-items:center;justify-content:center;border-radius:12px;font:600 13px/1 Inter,sans-serif;color:#F5F4EF;padding:0 10px;border:1px solid rgba(255,255,255,.25)}
+.ib:active{background:rgba(255,255,255,.12)}
+.spin{animation:sp 1s linear infinite;display:inline-block}@keyframes sp{to{transform:rotate(360deg)}}
+.banner{font:500 13px/1.4 Inter,sans-serif;padding:10px 14px;border-radius:12px;background:var(--soft);color:var(--ink)}
+.wide{display:block}@media (max-width:700px){.wide{display:none}}
+@media print{nav,.ov,.bar{display:none!important}}
+</style>
+</head>
+<body>
+<div class="ap" id="app" style="min-height:100vh;background:var(--bg);color:var(--ink);font-family:Inter,sans-serif">
+<div class="bar"><h1>HR &amp; Labour Law Daily</h1><button class="ib" id="refresh" aria-label="Refresh">↻ Refresh</button><button class="ib" id="theme" aria-label="Toggle dark mode">Dark</button></div>
+<div style="max-width:1240px;margin:0 auto;padding:18px 16px 56px;box-sizing:border-box;display:flex;flex-direction:column;gap:18px">
+<header style="display:flex;justify-content:space-between;align-items:flex-end;gap:12px 24px;flex-wrap:wrap;border-bottom:2px solid var(--ink);padding-bottom:14px">
+<div style="display:flex;flex-direction:column;gap:6px">
+<p class="lbl">Daily briefing · India-first · IR desk, Jharkhand</p>
+<h2 class="big" style="margin:0;font:700 40px/1.05 'Space Grotesk',sans-serif;letter-spacing:-0.02em">Edition <span id="ed">…</span></h2>
+</div>
+<div style="display:flex;flex-direction:column;gap:6px;max-width:360px">
+<span style="align-self:flex-start;display:inline-flex;align-items:center;gap:8px;font:600 13px/1 Inter,sans-serif;background:var(--card);border:1px solid var(--line);border-radius:99px;padding:8px 12px"><span id="dot" style="width:8px;height:8px;border-radius:99px;background:#16A34A"></span>Updated <span id="upd">…</span></span>
+<p class="wide" style="margin:0;font-size:13px;line-height:1.45;color:var(--mut)">Refreshed through the day: <span id="cad"></span>. Orange "New" marks items added in the latest update.</p>
+</div>
+</header>
+<div id="msg"></div>
+<nav id="tabs" aria-label="Sections" style="position:sticky;top:64px;z-index:10;background:var(--bg);padding:8px 0;display:flex;gap:8px;overflow-x:auto"></nav>
+<main id="view" style="display:flex;flex-direction:column;gap:22px"><p class="banner">Loading the latest briefing…</p></main>
+<p style="margin:0;font-size:12px;line-height:1.5;color:var(--mut)">Informational only, not legal advice. Check the notification before acting.</p>
+</div>
+<div id="ov"></div>
+</div>
+<script>
+var META={},TABS=[],DATA=[],ACTIONS=[],SOURCES=[],CPI='';
+var KEY='hrld-done';
+var q0=new URLSearchParams(location.search).get('tab');
+var st={tab:q0||(window.innerWidth<760?'top':'all'),sel:null,done:{}};
+try{st.done=JSON.parse(localStorage.getItem(KEY)||'{}')}catch(e){}
+try{if(localStorage.getItem('hrld-theme')==='dark')document.getElementById('app').classList.add('dark')}catch(e){}
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function of(t){return DATA.filter(function(d){return t==='new'?(d.n&&d.t!=='top'):d.t===t})}
+function nw(d){return d.n?'<span class="pill s-new">New</span>':''}
+function pill(d){return d.stage?'<span class="pill '+esc(d.sc)+'">'+esc(d.stage)+'</span>':''}
+var app=document.getElementById('app');
+document.getElementById('theme').onclick=function(){app.classList.toggle('dark');var dk=app.classList.contains('dark');document.documentElement.setAttribute('data-theme',dk?'dark':'light');try{localStorage.setItem('hrld-theme',dk?'dark':'light')}catch(e){}};
+function card(d){return '<button class="card" data-open="'+d.gi+'"><span style="display:flex;justify-content:space-between;align-items:center;gap:10px"><span class="tg '+esc(d.k)+'">'+esc(d.tag)+'</span><span style="display:flex;gap:6px">'+nw(d)+pill(d)+'</span></span><span style="font:700 17px/1.3 \'Space Grotesk\',sans-serif;color:var(--ink)">'+esc(d.h)+'</span><span class="clamp" style="font:400 14px/1.5 Inter,sans-serif;color:var(--mut)">'+esc(d.s)+'</span><span style="font:500 12px/1.3 Inter,sans-serif;color:var(--mut)">'+esc(d.d)+' · '+esc(d.src)+' · Open ›</span></button>'}
+function section(r){
+ var t=r[0],items=of(t),dn=Object.keys(st.done).filter(function(k){return st.done[k]}).length;
+ var cnt=t==='act'?dn+' of '+ACTIONS.length+' done':t==='src'?SOURCES.length+' links':items.length+(items.length===1?' item':' items');
+ var h='<section style="display:flex;flex-direction:column;gap:12px"><div style="display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:16px"><h2 style="margin:0;font:700 24px/1.2 \'Space Grotesk\',sans-serif">'+esc(r[1])+'</h2><span style="font-size:13px;color:var(--mut)">'+esc(r[2])+' · '+cnt+'</span></div>';
+ if(t==='cpi')h+=CPI;
+ if(t==='trk'){h+='<div style="background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden"><div class="thead" style="display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr) 150px minmax(0,1.5fr);gap:12px;padding:10px 14px;font:600 12px/1.2 Inter,sans-serif;color:var(--mut)"><span>Case / dispute</span><span>Forum</span><span>Stage</span><span>Next / status</span></div>'+items.map(function(d){return '<button class="trow" data-open="'+d.gi+'"><span style="font-weight:600">'+esc(d.h)+' '+nw(d)+'</span><span style="color:var(--mut)">'+esc(d.forum)+'</span>'+pill(d)+'<span>'+esc(d.next)+'</span></button>'}).join('')+'</div>'}
+ else if(t==='act'){h+='<div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px">'+ACTIONS.map(function(a,i){var k=a.slice(0,60),on=!!st.done[k];return '<button class="chk" data-chk="'+esc(k)+'" aria-pressed="'+on+'"><span style="flex:0 0 auto;width:22px;height:22px;border-radius:6px;border:2px solid var(--ink);display:flex;align-items:center;justify-content:center;font:700 14px/1 Inter,sans-serif">'+(on?'✓':'')+'</span><span'+(on?' style="text-decoration:line-through;color:var(--mut)"':'')+'>'+esc(a)+'</span></button>'}).join('')+'</div>'}
+ else if(t==='src'){h+='<div style="background:var(--card);border:1px solid var(--line);border-radius:14px;padding:8px 18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:0 24px">'+SOURCES.map(function(s){return '<a href="'+esc(s[1])+'" target="_blank" rel="noopener" style="padding:10px 0;border-bottom:1px solid var(--line);font-size:13px;line-height:1.4">'+esc(s[0])+'</a>'}).join('')+'</div>'}
+ else h+='<div class="grid">'+items.map(card).join('')+'</div>';
+ return h+'</section>';
+}
+function render(){
+ if(!DATA.length)return;
+ var all=st.tab==='all';
+ document.getElementById('ed').textContent=META.edition||'';document.getElementById('upd').textContent=META.updated||'';document.getElementById('cad').textContent=META.cadence||'';
+ document.getElementById('tabs').innerHTML=[['all','All']].concat(TABS).map(function(r){return '<button class="chip'+(r[0]===st.tab?' on':'')+'" data-tab="'+r[0]+'">'+esc(r[1])+(r[0]==='new'&&of('new').length?' ('+of('new').length+')':'')+'</button>'}).join('');
+ var h='';
+ if(all||st.tab==='top')h+='<section style="background:var(--hero);color:#F5F4EF;border-radius:18px;padding:22px;display:flex;flex-direction:column;gap:14px"><p style="margin:0;font:600 13px/1 \'Space Grotesk\',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#9FD8DC">Top 3 today</p><div class="hgrid">'+of('top').map(function(d,i){return '<button class="hcard" data-open="'+d.gi+'"><span style="display:flex;justify-content:space-between;align-items:center"><span style="font:700 34px/1 \'Space Grotesk\',sans-serif;color:#F59E5B">0'+(i+1)+'</span>'+nw(d)+'</span><span style="font:700 20px/1.25 \'Space Grotesk\',sans-serif">'+esc(d.h)+'</span><span class="clamp" style="font:400 14px/1.5 Inter,sans-serif;color:#D5E3E4">'+esc(d.s)+'</span><span style="font:600 13px/1.3 Inter,sans-serif;color:#9FD8DC">'+esc(d.d)+' · '+esc(d.src)+' · Open ›</span></button>'}).join('')+'</div></section>';
+ if(all||st.tab==='dates')h+='<section style="display:flex;flex-direction:column;gap:10px"><p class="lbl">Deadlines this week and next</p><div class="dgrid">'+of('dates').map(function(d){return '<button class="dcard" data-open="'+d.gi+'"><span class="'+esc(d.k)+'" style="font:700 19px/1 \'Space Grotesk\',sans-serif">'+esc(d.day)+'</span><span style="font-size:12px;line-height:1.35;color:var(--ink)">'+esc(d.h)+'</span></button>'}).join('')+'</div></section>';
+ TABS.filter(function(r){return r[0]!=='top'&&r[0]!=='dates'&&(all||r[0]===st.tab)}).forEach(function(r){h+=section(r)});
+ document.getElementById('view').innerHTML=h;
+ var ov=document.getElementById('ov');
+ if(st.sel===null||!DATA[st.sel]){st.sel=null;ov.innerHTML='';document.body.classList.remove('lock');return}
+ var c=DATA[st.sel],sib=DATA.filter(function(d){return d.t===c.t}),ix=sib.indexOf(c),tr=TABS.filter(function(r){return r[0]===c.t})[0],tl=tr?tr[1]:'';
+ function rw(l,x,b){return x?'<div class="row"><span style="color:var(--mut);font-weight:600">'+l+'</span><span'+(b?' style="font-weight:600"':'')+'>'+esc(x)+'</span></div>':''}
+ ov.innerHTML='<div class="ov" data-act="bg"><article role="dialog" aria-modal="true" aria-label="'+esc(c.h)+'" style="width:100%;max-width:720px;box-sizing:border-box;background:var(--card);color:var(--ink);border-radius:20px;padding:calc(16px + env(safe-area-inset-top)) 22px 24px;display:flex;flex-direction:column;gap:14px">'+
+ '<div style="display:flex;justify-content:space-between;align-items:center;gap:12px"><button class="nav" data-act="close">← Back</button><span style="font:600 13px/1 Inter,sans-serif;color:var(--mut)">'+esc(tl)+' · '+(ix+1)+' / '+sib.length+'</span><button class="nav" data-act="share">Share</button></div>'+
+ '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span class="tg '+esc(c.k)+'">'+esc(c.tag)+'</span><span style="display:flex;gap:6px">'+nw(c)+pill(c)+'</span></div>'+
+ '<h2 style="margin:0;font:700 26px/1.2 \'Space Grotesk\',sans-serif">'+esc(c.h)+'</h2><p style="margin:0;font:400 17px/1.6 Inter,sans-serif">'+esc(c.s)+'</p><div>'+
+ rw("Who's affected",c.who)+rw('Date / deadline',c.when)+rw('Forum',c.forum)+rw('Next / status',c.next)+rw('Action for HR/IR',c.act,1)+rw('Published',c.d+' · '+c.src)+
+ '</div><a href="'+esc(c.url)+'" target="_blank" rel="noopener" style="align-self:flex-start;min-height:44px;display:inline-flex;align-items:center;padding:0 18px;border-radius:12px;background:var(--ink);color:var(--bg);font:600 14px/1 Inter,sans-serif;text-decoration:none">Read more at '+esc(c.src)+' ↗</a>'+
+ '<div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;padding-top:6px"><button class="nav" data-act="prev">‹ Previous</button><button class="nav" data-act="next">Next ›</button></div></article></div>';
+ document.body.classList.add('lock');
+}
+function step(n){var c=DATA[st.sel],s=DATA.filter(function(d){return d.t===c.t}),i=s.indexOf(c);st.sel=s[(i+n+s.length)%s.length].gi;render()}
+function share(){var c=DATA[st.sel];if(!c)return;var txt=c.h+'\n\n'+c.s+(c.act?'\n\nAction: '+c.act:'')+'\n\nSource: '+c.url+'\n— HR & Labour Law Daily';
+ if(navigator.share){navigator.share({title:c.h,text:txt}).catch(function(){})}else{window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank')}}
+document.addEventListener('click',function(e){
+ if(e.target.dataset&&e.target.dataset.act==='bg'){st.sel=null;history.back();render();return}
+ var b=e.target.closest('button');if(!b)return;
+ if(b.id==='refresh'){load(true);return}
+ if(b.dataset.tab){st.tab=b.dataset.tab;st.sel=null;render();window.scrollTo(0,0);var t=document.querySelector('[data-tab="'+st.tab+'"]');if(t)t.scrollIntoView({inline:'center',block:'nearest'});return}
+ if(b.dataset.open){st.sel=+b.dataset.open;history.pushState({d:1},'');render();return}
+ if(b.dataset.chk){var k=b.dataset.chk;st.done[k]=!st.done[k];try{localStorage.setItem(KEY,JSON.stringify(st.done))}catch(e){}render();return}
+ var a=b.dataset.act;if(a==='close'){st.sel=null;history.back();render()}if(a==='prev')step(-1);if(a==='next')step(1);if(a==='share')share();
+});
+window.addEventListener('popstate',function(){if(st.sel!==null){st.sel=null;render()}});
+document.addEventListener('keydown',function(e){if(st.sel===null)return;if(e.key==='ArrowRight')step(1);if(e.key==='ArrowLeft')step(-1);if(e.key==='Escape'){st.sel=null;render()}});
+var sx=null;document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+document.addEventListener('touchend',function(e){if(st.sel===null||sx===null)return;var dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>70)step(dx<0?1:-1);sx=null});
+function apply(j){META=j.META||{};TABS=j.TABS||[];DATA=j.DATA||[];ACTIONS=j.ACTIONS||[];SOURCES=j.SOURCES||[];CPI=j.cpiHtml||'';DATA.forEach(function(d,i){d.gi=i});render()}
+function msg(t){document.getElementById('msg').innerHTML=t?'<p class="banner">'+t+'</p>':''}
+function load(manual){
+ var r=document.getElementById('refresh');r.innerHTML='<span class="spin">↻</span>';
+ fetch('data.json?t='+Date.now(),{cache:'no-store'}).then(function(x){if(!x.ok)throw 0;return x.json()}).then(function(j){
+  var was=META.updated;apply(j);try{localStorage.setItem('hrld-data',JSON.stringify(j))}catch(e){}
+  msg(!navigator.onLine?'You are offline. Showing the last saved update ('+esc(j.META.updated)+').':manual?(was===j.META.updated?'Already up to date ('+esc(j.META.updated)+').':'Updated to '+esc(j.META.updated)+'.'):'');
+  document.getElementById('dot').style.background='#16A34A';
+ }).catch(function(){
+  if(!DATA.length){try{var c=JSON.parse(localStorage.getItem('hrld-data')||'null');if(c)apply(c)}catch(e){}}
+  document.getElementById('dot').style.background='#D97706';
+  msg(DATA.length?'You are offline. Showing the last saved update.':'Could not load the briefing. Check your connection and tap Refresh.');
+ }).finally(function(){r.textContent='↻ Refresh'});
+}
+try{var c0=JSON.parse(localStorage.getItem('hrld-data')||'null');if(c0)apply(c0)}catch(e){}
+load(false);
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='visible')load(false)});
+if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js').catch(function(){})}
+</script>
+</body>
+</html>
